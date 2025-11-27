@@ -1,0 +1,23 @@
+import turtle
+import math
+
+def rajzol():
+    turtle.penup()
+    oldal = 150
+    R = 2 * oldal / math.sqrt(10 - 2 * math.sqrt(5))
+    turtle.goto(0, R)
+    turtle.setheading(-72)
+    turtle.pendown()
+    turtle.pencolor('green')
+    turtle.pensize(5)
+    for _ in range(5):
+        turtle.forward(oldal)
+        turtle.right(72)
+
+turtle.hideturtle()
+turtle.bgcolor("white")
+ablak = turtle.Screen()
+turtle.listen()
+turtle.onkey(turtle.bye, 'Escape')
+turtle.onkey(rajzol, 'a')
+turtle.mainloop()
